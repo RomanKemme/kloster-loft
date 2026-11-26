@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kloster Loft &amp; Vacation Retreat – Workation &amp; Digital Detox im Kloster Volkenroda</title>
+  <meta name="description" content="Privacy-Pods ab 35 € pro Nacht in einem fast 900 Jahre alten Kloster in Thüringen. Coworking, Offline-Zonen, Yoga im Christus-Pavillon und ein rein pflanzliches Café. Eröffnung am 08.09.2027.">
+  <meta name="theme-color" content="#7D8B76">
+  <meta property="og:title" content="Kloster Loft & Vacation Retreat">
+  <meta property="og:description" content="Workation & Digital Detox Retreat im Kloster Volkenroda, Thüringen. Eröffnung 08.09.2027.">
+  <meta property="og:image" content="assets/logo.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -12 24 24'%3E%3Crect x='-12' y='-12' width='24' height='24' rx='5' fill='%237D8B76'/%3E%3Cpath d='M-4.1 -4.1 A4.2 4.2 0 1 1 4.1 -4.1 A4.2 4.2 0 1 1 4.1 4.1 A4.2 4.2 0 1 1 -4.1 4.1 A4.2 4.2 0 1 1 -4.1 -4.1 Z' fill='none' stroke='%23FBF7F4' stroke-width='1.6'/%3E%3Ccircle r='1.7' fill='%23FBF7F4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Marcellus&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    document.documentElement.classList.add('js');
+    /* Optionale Fotos: probiert .jpg → .png → .webp → .jpeg; fehlt alles, bleibt die gezeichnete Fallback-Kachel stehen. */
+    window.klImgFallback = function (img) {
+      var exts = ['.jpg', '.png', '.webp', '.jpeg'];
+      var i = +(img.dataset.try || 0) + 1;
+      if (i < exts.length) {
+        img.dataset.try = i;
+        img.src = img.src.replace(/\.(jpe?g|png|webp)$/i, exts[i]);
+        return;
+      }
+      var fig = img.closest('figure');
+      if (fig && fig.hasAttribute('data-optional')) fig.remove(); else img.remove();
+    };
+  </script>
+</head>
+<body>
+
+<!-- ============ SVG-Sprite: Ornamente, Blüten, Icons ============ -->
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="kl-wc" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="8" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <radialGradient id="kl-petal" cx="38%" cy="34%" r="72%">
+      <stop offset="0" stop-color="#FFFCF3"/>
+      <stop offset=".55" stop-color="#F4EBCD"/>
+      <stop offset="1" stop-color="#DFCF9E"/>
+    </radialGradient>
+    <g id="kl-blossom">
+      <circle r="16" fill="url(#kl-petal)"/>
+      <path d="M-12.5 -3 C -10 -12, 6 -15, 12 -6" fill="none" stroke="#FFFDF6" stroke-width="2.2" opacity=".75"/>
+      <path d="M-10 8 C -4 13, 6 13, 11 7" fill="none" stroke="#CDBC86" stroke-width="1.2" opacity=".6"/>
+      <path d="M-1 -3.5 C -4.5 -1, -3.5 3.5, 0 5 C 3.5 3.5, 4.5 -1, 1 -3.5 C .5 -2.5, -.5 -2.5, -1 -3.5 Z" fill="#6E6A3A"/>
+    </g>
+    <g id="kl-leaf">
+      <path d="M0 0 C 7 -5, 17 -5, 25 0 C 17 4, 7 4, 0 0 Z" fill="#A9B18D" opacity=".9"/>
+      <path d="M1.5 0 H 22" stroke="#8B9370" stroke-width=".7"/>
+    </g>
+  </defs>
+
+  <symbol id="i-quatrefoil" viewBox="-12 -12 24 24">
+    <path d="M-4.1 -4.1 A4.2 4.2 0 1 1 4.1 -4.1 A4.2 4.2 0 1 1 4.1 4.1 A4.2 4.2 0 1 1 -4.1 4.1 A4.2 4.2 0 1 1 -4.1 -4.1 Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+    <circle r="1.6" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0 1 19 0"/><path d="M5.5 12.5a9.5 9.5 0 0 1 13 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1" fill="currentColor"/></symbol>
+  <symbol id="i-wifi-off" viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0 1 19 0"/><path d="M5.5 12.5a9.5 9.5 0 0 1 13 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1" fill="currentColor"/><path d="M3.5 3.5l17 17"/></symbol>
+  <symbol id="i-lotus" viewBox="0 0 24 24"><path d="M12 5c2 2.2 3 4.6 3 7.2 0 3-1.3 5.3-3 6.8-1.7-1.5-3-3.8-3-6.8 0-2.6 1-5 3-7.2Z"/><path d="M12 19c-3 .2-6.4-1-8.5-4 1.8-.9 4.2-1.2 6.3-.4"/><path d="M12 19c3 .2 6.4-1 8.5-4-1.8-.9-4.2-1.2-6.3-.4"/></symbol>
+  <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 20v-8"/><path d="M12 12c0-4-3-6-7-6 0 4 3 6 7 6Z"/><path d="M12 14c0-3 2.5-5 6-5 0 3-2.5 5-6 5Z"/><path d="M7 20h10"/></symbol>
+  <symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 21v-6"/><path d="M12 15c-4 0-6-2.2-6-5 0-2.5 2-4.2 3.5-4.5C10.2 3.8 11 3 12 3s1.8.8 2.5 2.5C16 5.8 18 7.5 18 10c0 2.8-2 5-6 5Z"/><path d="M9.5 21h5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="12.5" height="12" rx="1.5"/><path d="M15.5 10.5 21 7.5v9l-5.5-3"/></symbol>
+  <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 8a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v2a2 2 0 0 0 0 4v2a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-2a2 2 0 0 0 0-4Z"/><path d="M14.5 7.5v1.5M14.5 11.25v1.5M14.5 15v1.5"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 9h12v4a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3c-.8 1 .8 2 0 3M12 3c-.8 1 .8 2 0 3"/><path d="M3 21h15"/></symbol>
+  <symbol id="i-laptop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="10" rx="1"/><path d="M2.5 18.5h19"/></symbol>
+  <symbol id="i-pavilion" viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M5 20V9h14v11"/><path d="M4 9l8-4.5L20 9"/><path d="M9.5 9v11M14.5 9v11M5 14.5h14"/></symbol>
+  <symbol id="i-arch" viewBox="0 0 24 24"><path d="M4 21V10a8 8 0 0 1 16 0v11"/><path d="M9 21v-6a3 3 0 0 1 6 0v6"/><path d="M2.5 21h19"/></symbol>
+  <symbol id="i-rings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12.4" cy="11.6" r="5.4"/><circle cx="12.8" cy="11.2" r="2.3"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14Z"/><path d="M5 19 13 11"/></symbol>
+  <symbol id="i-cycle" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-13.7 5.6"/><path d="M4 12a8 8 0 0 1 13.7-5.6"/><path d="M17.8 3v3.6h-3.6"/><path d="M6.2 21v-3.6h3.6"/></symbol>
+  <symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 10.5h14"/><circle cx="9" cy="13.8" r=".9" fill="currentColor"/><circle cx="15" cy="13.8" r=".9" fill="currentColor"/><path d="M8 21l2-4M16 21l-2-4"/></symbol>
+  <symbol id="i-shuttle" viewBox="0 0 24 24"><path d="M3 16V8a2 2 0 0 1 2-2h11l5 5v5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1Z"/><path d="M3 11h18"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M4 16v-3.5L6 8h12l2 4.5V16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1Z"/><path d="M4 12.5h16"/><circle cx="8" cy="17" r="1.6"/><circle cx="16" cy="17" r="1.6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v3M15 12v2"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.3c3 0 5.5 2 5.5 5.2"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="1.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+<!-- ============ Header ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="site-header__inner">
+    <a class="brand" href="#top" aria-label="Kloster Loft – zum Seitenanfang">
+      <svg class="brand__mark" aria-hidden="true"><use href="#i-quatrefoil"/></svg>
+      <span class="brand__text">
+        <span class="brand__name">Kloster Loft</span>
+        <span class="brand__sub">&amp; Vacation Retreat</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="siteNav" aria-label="Hauptnavigation">
+      <ul class="nav__list">
+        <li><a href="#idee">Idee</a></li>
+        <li><a href="#ort">Ort</a></li>
+        <li><a href="#schlafen">Schlafen</a></li>
+        <li><a href="#raeume">Räume</a></li>
+        <li><a href="#preise">Preise</a></li>
+        <li><a href="#app">App</a></li>
+        <li><a href="#anreise">Anreise</a></li>
+      </ul>
+      <a class="btn btn--primary nav__cta-mobile" href="#vormerken">Eröffnung vormerken</a>
+    </nav>
+
+    <a class="btn btn--primary btn--small header-cta" href="#vormerken">Vormerken</a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav">
+      <span class="nav-toggle__bars" aria-hidden="true"></span>
+      <span class="nav-toggle__label">Menü</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ Hero ============ -->
+  <section class="hero" id="top" aria-label="Willkommen">
+    <div class="hero__stage">
+    <div class="sprig sprig--hero-tr" data-seed="7" aria-hidden="true"></div>
+    <div class="sprig sprig--hero-bl" data-seed="23" aria-hidden="true"></div>
+
+    <div class="hero__card frame">
+      <h1 class="visually-hidden">Kloster Loft &amp; Vacation Retreat</h1>
+      <img class="hero__logo" src="assets/logo.png" width="1144" height="727" alt="Logo Kloster Loft &amp; Vacation Retreat: Klosterkirche, Fachwerkhaus und gläserner Christus-Pavillon zwischen zwei Bäumen">
+      <p class="hero__claim">Abschalten. Ankommen. Arbeiten – oder eben nicht.</p>
+      <p class="hero__sub">Workation &amp; Digital Detox Retreat in einem fast 900 Jahre alten Kloster in Thüringen.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#schlafen">Pods entdecken</a>
+        <a class="btn btn--ghost" href="#vormerken">Eröffnung vormerken</a>
+      </div>
+      <ul class="hero__facts">
+        <li><strong>ab 35 €</strong><span>pro Pod &amp; Nacht</span></li>
+        <li><strong>1131</strong><span>von Zisterziensern gegründet</span></li>
+        <li><strong>08.09.27</strong><span>Eröffnung</span></li>
+      </ul>
+    </div>
+    </div>
+
+    <a class="hero__scroll" href="#idee" aria-label="Weiter zur Idee">
+      <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>
+    </a>
+  </section>
+
+  <!-- ============ Idee ============ -->
+  <section class="section section--cream" id="idee">
+    <div class="container idea">
+      <div class="idea__text reveal">
+        <p class="eyebrow">Unsere Idee</p>
+        <h2 class="title">Kloster trifft Loft</h2>
+        <div class="ornament ornament--left" aria-hidden="true"><span></span><svg><use href="#i-quatrefoil"/></svg><span></span></div>
+        <p class="lead">Ein fast 900 Jahre altes Kloster – neu gedacht für eine Generation, die beides will: abschalten und weiterkommen.</p>
+        <p>Das Kloster-Loft verbindet <strong>Digital Detox</strong> und <strong>Workation</strong> an einem Ort. Wir sind eine Mischung aus Hostel und Boutique-Hotel, ein „Poshtel“: bezahlbare Schlafplätze in Privacy-Pods, dazu hochwertiges Design und viele Flächen zum Zusammensein.</p>
+        <p>Alte Steinmauern treffen auf heimisches Naturholz und Sichtbeton. Minimalistisch, nachhaltig, ruhig – ein Ort, an den du dich erinnerst und den du gerne teilst.</p>
+      </div>
+
+      <aside class="idea__quote frame reveal" aria-label="Unser Grundwert">
+        <p class="quote">„Come as you are.“</p>
+        <p>Das Kloster-Loft ist zu 100&nbsp;% weltlich und offen für alle, unabhängig von Herkunft, Glaube oder Identität. Die alte Architektur ist die Kulisse: für Ruhe, Begegnung und konzentriertes Arbeiten.</p>
+        <svg class="idea__quote-mark" aria-hidden="true"><use href="#i-quatrefoil"/></svg>
+      </aside>
+    </div>
+
+    <div class="container">
+      <ul class="values reveal" aria-label="Was uns wichtig ist">
+        <li><span class="values__k">Bezahlbar</span><span>Privacy-Pods ab 35 € pro Nacht.</span></li>
+        <li><span class="values__k">Gemeinsam</span><span>Kochen, Lagerfeuer, Leute treffen. Rückzug inklusive.</span></li>
+        <li><span class="values__k">Sinnvoll</span><span>Nachhaltig umgebaut, rein pflanzlich gekocht.</span></li>
+        <li><span class="values__k">Erlebnis statt Luxus</span><span>Ein Ort mit Geschichte und Wiedererkennungswert.</span></li>
+        <li><span class="values__k">Digital, nicht dauerhaft online</span><span>Eine App für alles, Offline-Zonen für dich.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ Modus: Detox / Workation ============ -->
+  <section class="section mode" id="modus" data-mode="detox" aria-labelledby="modeTitle">
+    <p class="mode__bgword" aria-hidden="true">Offline</p>
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Workation &amp; Digital Detox</p>
+        <h2 class="title" id="modeTitle">Offline oder online?</h2>
+        <div class="ornament" aria-hidden="true"><span></span><svg><use href="#i-quatrefoil"/></svg><span></span></div>
+        <p class="lead">Beides. Du entscheidest – jeden Tag neu.</p>
+      </header>
+
+      <div class="mode-toggle reveal" role="group" aria-label="Modus wählen">
+        <span class="mode-toggle__pill" aria-hidden="true"></span>
+        <button type="button" class="mode-toggle__btn" data-mode="detox" aria-pressed="true">
+          <svg class="ico" aria-hidden="true"><use href="#i-wifi-off"/></svg> Digital Detox
+        </button>
+        <button type="button" class="mode-toggle__btn" data-mode="work" aria-pressed="false">
+          <svg class="ico" aria-hidden="true"><use href="#i-wifi"/></svg> Workation
+        </button>
+      </div>
+
+      <div class="mode__panel" data-panel="detox" aria-live="polite">
+        <article class="tile">
+          <svg class="tile__ico" aria-hidden="true"><use href="#i-wifi-off"/></svg>
+          <h3>Offline-Zonen</h3>
+          <p>Im Klostergarten und im Retreat-Space gibt es bewusst kein WLAN. Nur du, alte Mauern und viel Grün.</p>
+        </article>
+        <article class="tile">
+          <svg class="tile__ico" aria-hidden="true"><use href="#i-lotus"/></svg>
+          <h3>Yoga &amp; Meditation</h3>
+          <p>Geführte Kurse im Christus-Pavillon, auch im Winter. Drop-in, 60 Minuten, 15 €.</p>
+        </article>
+        <article class="tile">
+          <svg class="tile__ico" aria-hidden="true"><use href="#i-sprout"/></svg>
+          <h3>Klostergarten</h3>
+          <p>Outdoor-Lounge mit Gemüse- und Kräuterbeeten. Ernte, was du abends kochst.</p>
+        </article>
+        <article class="tile">
+          <svg class="tile__ico" aria-hidden="true"><use href="#i-tree"/></svg>
+          <h3>Natur ringsum</h3>
+          <p>Wanderungen und Achtsamkeitstrainings draußen. Der Nationalpark Hainich liegt in der Region.</p>
+        </article>
+      </div>
+
+      <div class="mode__panel" data-panel="work" hidden aria-live="polite">
+        <article class="tile">
+          <svg class="tile__ico" aria-hidden="true"><use href="#i-wifi"/></svg>
+          <h3>Schnelles WLAN</h3>
+          <p>Stabil genug für Calls, Uploads und Deadlines. Im Coworking-Space ist Online-Sein ausdrücklich erlaubt.</p>
+        </article>
+        <article class="tile">
+          <svg class="tile__ico" aria-hidden="true"><use href="#i-clock"/></svg>
+          <h3>Coworking 24/7</h3>
+          <p>Für Gäste rund um die Uhr geöffnet – für Frühaufsteher und Nachteulen.</p>
+        </article>
+        <article class="tile">
+          <svg class="tile__ico" aria-hidden="true"><use href="#i-video"/></svg>
+          <h3>Meeting-Box</h3>
+          <p>Ein ruhiger Rückzugsraum für Calls und kleine Team-Meetings.</p>
+        </article>
+        <article class="tile">
+          <svg class="tile__ico" aria-hidden="true"><use href="#i-ticket"/></svg>
+          <h3>Workation-Pass</h3>
+          <p>WLAN, Coworking-Desk, Drucken und Meeting-Box für 12 € am Tag oder 50 € die Woche.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Ort ============ -->
+  <section class="section section--cream" id="ort">
+    <div class="container place">
+      <figure class="photo photo--portrait place__photo reveal">
+        <div class="photo__fallback photo__fallback--emblem">
+          <img src="assets/logo-emblem.png" width="1060" height="366" alt="" loading="lazy">
+        </div>
+        <img class="photo__img" src="assets/img/kloster.jpg" alt="Kloster Volkenroda mit Klosterkirche und Christus-Pavillon" loading="lazy" onerror="window.klImgFallback&&klImgFallback(this)">
+        <figcaption>Kloster Volkenroda · Körner, Thüringen</figcaption>
+      </figure>
+
+      <div class="place__text reveal">
+        <p class="eyebrow">Der Ort</p>
+        <h2 class="title">Kloster Volkenroda</h2>
+        <div class="ornament ornament--left" aria-hidden="true"><span></span><svg><use href="#i-quatrefoil"/></svg><span></span></div>
+        <p class="lead">Im ruhigen Nordwesten Thüringens: weit weg vom Trubel, nah an der Natur.</p>
+        <p>Das Kloster liegt in der Gemeinde Körner im Unstrut-Hainich-Kreis. 1131 gründeten Zisterzienser die Anlage. Ihre Klosterkirche gilt als die älteste noch erhaltene Zisterzienser-Klosterkirche Deutschlands.</p>
+        <p>Gleich daneben steht der Christus-Pavillon. Gebaut wurde er für die EXPO 2000 in Hannover, danach wurde er in Volkenroda wieder aufgebaut, an der Stelle des fast vollständig zerstörten Längsschiffs. Bei uns wird er zum Raum für Yoga, Meditation und Retreats.</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <ol class="timeline reveal" aria-label="Geschichte des Ortes">
+        <li><span class="timeline__year">1131</span><span>Zisterzienser gründen das Kloster Volkenroda.</span></li>
+        <li><span class="timeline__year">2000</span><span>Der Christus-Pavillon steht auf der EXPO in Hannover.</span></li>
+        <li><span class="timeline__year">Danach</span><span>Wiederaufbau in Volkenroda, am Platz des alten Längsschiffs.</span></li>
+        <li class="is-future"><span class="timeline__year">2027</span><span>Das Kloster-Loft öffnet am 8. September.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ Schlafen ============ -->
+  <section class="section section--paper" id="schlafen">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Zimmer &amp; Pods</p>
+        <h2 class="title">Schlafen im Pod</h2>
+        <div class="ornament" aria-hidden="true"><span></span><svg><use href="#i-quatrefoil"/></svg><span></span></div>
+        <p class="lead">Gemeinschaft erleben und trotzdem eine eigene Rückzugsecke haben.</p>
+      </header>
+
+      <ul class="stats reveal" aria-label="Kapazität">
+        <li><strong data-count="24">24</strong><span>Zimmer</span></li>
+        <li><strong data-count="84">84</strong><span>Betten</span></li>
+        <li><strong data-count="68">68</strong><span>Privacy-Pods</span></li>
+        <li><strong data-count="80" data-suffix=" %">80 %</strong><span>Community-Betten</span></li>
+      </ul>
+
+      <div class="pod reveal">
+        <figure class="pod__figure">
+          <svg class="pod__svg" viewBox="0 0 520 380" role="img" aria-labelledby="podTitle">
+            <title id="podTitle">Illustration: zwei übereinanderliegende Privacy-Pods aus Holz mit Vorhang, Leselicht, Steckdose und Schließfächern vor einer Sichtbetonwand</title>
+            <defs>
+              <radialGradient id="podGlow" gradientUnits="userSpaceOnUse" cx="135" cy="86" r="150">
+                <stop offset="0" stop-color="#F7D98F" stop-opacity=".8"/>
+                <stop offset="1" stop-color="#F7D98F" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="podGlow2" gradientUnits="userSpaceOnUse" cx="412" cy="236" r="90">
+                <stop offset="0" stop-color="#F7D98F" stop-opacity=".85"/>
+                <stop offset="1" stop-color="#F7D98F" stop-opacity="0"/>
+              </radialGradient>
+              <clipPath id="podUpper"><rect x="95" y="62" width="330" height="112" rx="30"/></clipPath>
+              <clipPath id="podLower"><rect x="95" y="192" width="330" height="100" rx="30"/></clipPath>
+            </defs>
+            <!-- Sichtbetonwand -->
+            <rect width="520" height="380" fill="#E7E2DA"/>
+            <g stroke="#DAD4CA" stroke-width="1.2">
+              <path d="M0 95H520M0 190H520M0 285H520M173 0V352M346 0V352"/>
+            </g>
+            <g fill="#D3CCC1">
+              <circle cx="28" cy="47" r="3"/><circle cx="28" cy="142" r="3"/><circle cx="28" cy="237" r="3"/>
+              <circle cx="500" cy="47" r="3"/><circle cx="500" cy="142" r="3"/><circle cx="500" cy="237" r="3"/>
+              <circle cx="145" cy="18" r="3"/><circle cx="318" cy="18" r="3"/>
+            </g>
+            <rect x="0" y="352" width="520" height="28" fill="#D7D0C4"/>
+            <!-- Holzkorpus -->
+            <rect x="70" y="36" width="380" height="272" rx="12" fill="#D8BC95"/>
+            <g fill="none" stroke="#C6A57B" stroke-width="1.2" opacity=".7">
+              <path d="M82 48C160 44 300 52 438 46"/>
+              <path d="M82 182C170 178 300 186 438 181"/>
+              <path d="M82 300C180 296 290 303 438 298"/>
+            </g>
+            <!-- oberer Pod -->
+            <rect x="95" y="62" width="330" height="112" rx="30" fill="#4C5143"/>
+            <g clip-path="url(#podUpper)">
+              <rect x="95" y="62" width="330" height="112" fill="url(#podGlow)"/>
+              <rect x="95" y="150" width="330" height="30" fill="#EFE8DC"/>
+              <rect x="108" y="133" width="64" height="21" rx="10" fill="#FBF7F4"/>
+              <rect x="196" y="143" width="170" height="11" rx="5" fill="#A9B4A2"/>
+              <rect x="232" y="138" width="22" height="7" rx="2" fill="#5B5F52"/>
+            </g>
+            <path d="M125 68h20l-3 10h-14z" fill="#B48C63"/>
+            <circle cx="135" cy="84" r="5" fill="#FBE7B0"/>
+            <rect x="196" y="112" width="18" height="13" rx="3" fill="#EDE6D9"/>
+            <circle cx="202" cy="118.5" r="1.4" fill="#7A7468"/><circle cx="208" cy="118.5" r="1.4" fill="#7A7468"/>
+            <path d="M214 120c10 2 14 8 22 18" fill="none" stroke="#EDE6D9" stroke-width="1.6"/>
+            <line x1="92" y1="58" x2="428" y2="58" stroke="#8A6E4E" stroke-width="3" stroke-linecap="round"/>
+            <path d="M340 58H428V176C418 180 408 174 398 178C388 182 378 175 368 179C356 183 348 176 340 179Z" fill="#8D9A86"/>
+            <g stroke="#7A8772" stroke-width="1.5" opacity=".8"><path d="M354 61V177M370 61V178M386 61V177M402 61V177M416 61V176"/></g>
+            <g stroke="#A5B09E" stroke-width="1" opacity=".8"><path d="M348 61V178M362 61V178M378 61V178M394 61V177M409 61V177"/></g>
+            <!-- unterer Pod -->
+            <rect x="95" y="192" width="330" height="100" rx="30" fill="#4C5143"/>
+            <g clip-path="url(#podLower)"><rect x="95" y="192" width="330" height="100" fill="url(#podGlow2)"/></g>
+            <line x1="92" y1="188" x2="428" y2="188" stroke="#8A6E4E" stroke-width="3" stroke-linecap="round"/>
+            <path d="M92 188H398V292C380 297 362 289 344 294C326 299 308 290 290 295C272 300 254 291 236 296C218 300 200 291 182 295C164 299 146 290 128 294C112 298 100 292 92 294Z" fill="#8D9A86"/>
+            <g stroke="#7A8772" stroke-width="1.5" opacity=".8"><path d="M112 191V294M140 191V295M168 191V295M196 191V295M224 191V296M252 191V295M280 191V295M308 191V294M336 191V295M364 191V294M386 191V293"/></g>
+            <!-- Leiter -->
+            <g stroke="#B48C63" stroke-linecap="round">
+              <path d="M460 40V352M484 40V352" stroke-width="5"/>
+              <path d="M460 72H484M460 110H484M460 148H484M460 186H484M460 224H484M460 262H484M460 300H484M460 338H484" stroke-width="4"/>
+            </g>
+            <!-- Schließfächer -->
+            <g fill="#C8A67C">
+              <rect x="70" y="314" width="92" height="36" rx="3"/><rect x="165" y="314" width="92" height="36" rx="3"/>
+              <rect x="260" y="314" width="92" height="36" rx="3"/><rect x="355" y="314" width="95" height="36" rx="3"/>
+            </g>
+            <g fill="#8A6E4E"><circle cx="150" cy="332" r="3"/><circle cx="245" cy="332" r="3"/><circle cx="340" cy="332" r="3"/><circle cx="438" cy="332" r="3"/></g>
+            <g fill="none" stroke="#8A6E4E" stroke-width="1.6" stroke-linecap="round">
+              <path d="M207 326a8 8 0 0 1 0 12M212 322a14 14 0 0 1 0 20M217 318a20 20 0 0 1 0 28"/>
+            </g>
+            <!-- Pflanze -->
+            <g>
+              <path d="M18 312c4-20 10-30 16-38M34 314c2-18 0-30-4-42M30 316c8-14 16-20 24-24" fill="none" stroke="#7D8B76" stroke-width="2"/>
+              <ellipse cx="34" cy="276" rx="5" ry="10" fill="#8D9A86" transform="rotate(30 34 276)"/>
+              <ellipse cx="30" cy="272" rx="5" ry="11" fill="#7D8B76" transform="rotate(-15 30 272)"/>
+              <ellipse cx="52" cy="292" rx="5" ry="10" fill="#A9B4A2" transform="rotate(60 52 292)"/>
+              <ellipse cx="20" cy="300" rx="4.5" ry="9" fill="#A9B4A2" transform="rotate(-30 20 300)"/>
+              <path d="M16 318h32l-4 34H20z" fill="#B26E4D"/>
+            </g>
+          </svg>
+
+          <button class="hotspot" type="button" style="left:73.6%;top:31%" data-spot="1" aria-label="Vorhang" aria-describedby="spot1">1</button>
+          <button class="hotspot" type="button" style="left:26%;top:22%" data-spot="2" aria-label="Licht" aria-describedby="spot2">2</button>
+          <button class="hotspot" type="button" style="left:39.4%;top:31%" data-spot="3" aria-label="Steckdose" aria-describedby="spot3">3</button>
+          <button class="hotspot" type="button" style="left:40.8%;top:87.4%" data-spot="4" aria-label="Schließfach" aria-describedby="spot4">4</button>
+        </figure>
+
+        <div class="pod__legend">
+          <h3 class="pod__title">Was steckt im Pod?</h3>
+          <p>Jeder Privacy-Pod ist eine Schlafkabine mit allem, was du für deine eigene kleine Welt brauchst.</p>
+          <ol class="legend">
+            <li data-spot="1" id="spot1"><span class="legend__n">1</span><span><strong>Vorhang</strong> Zuziehen, und du bist für dich.</span></li>
+            <li data-spot="2" id="spot2"><span class="legend__n">2</span><span><strong>Licht</strong> Dein eigenes Leselicht, ohne den ganzen Raum zu wecken.</span></li>
+            <li data-spot="3" id="spot3"><span class="legend__n">3</span><span><strong>Steckdose</strong> Handy und Laptop laden, direkt am Kopfende.</span></li>
+            <li data-spot="4" id="spot4"><span class="legend__n">4</span><span><strong>Schließfach</strong> Platz für Laptop und Wertsachen. Und für dein Handy in der Detox-Phase.</span></li>
+          </ol>
+        </div>
+      </div>
+
+      <figure class="photo photo--wide reveal" data-optional>
+        <img class="photo__img" src="assets/img/zimmer.jpg" alt="Community-Room mit Privacy-Pods aus Naturholz vor historischen Steinmauern" loading="lazy" onerror="window.klImgFallback&&klImgFallback(this)">
+      </figure>
+
+      <div class="rooms">
+        <article class="room reveal">
+          <div class="room__viz room__viz--6" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <p class="room__meta">6 Zimmer · 36 Pods</p>
+          <h3>Community-Room <span>mit 6 Pods</span></h3>
+          <p>Maximal Community, kleinster Preis. Perfekt, wenn du neue Leute kennenlernen willst.</p>
+          <p class="room__price"><strong>35–45 €</strong> pro Pod / Nacht</p>
+        </article>
+        <article class="room reveal">
+          <div class="room__viz room__viz--4" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <p class="room__meta">8 Zimmer · 32 Pods</p>
+          <h3>Community-Room <span>mit 4 Pods</span></h3>
+          <p>Etwas kleiner, etwas ruhiger. Gemeinschaft im überschaubaren Rahmen.</p>
+          <p class="room__price"><strong>35–45 €</strong> pro Pod / Nacht</p>
+        </article>
+        <article class="room reveal">
+          <div class="room__viz room__viz--dz" aria-hidden="true"><i></i></div>
+          <p class="room__meta">6 Zimmer · 12 Betten</p>
+          <h3>Doppelzimmer <span>privat</span></h3>
+          <p>Minimalistisch und ruhig, zu zweit. Für alle, die Gemeinschaft lieber dosieren.</p>
+          <p class="room__price"><strong>85–110 €</strong> pro Zimmer / Nacht</p>
+        </article>
+        <article class="room reveal">
+          <div class="room__viz room__viz--ez" aria-hidden="true"><i></i></div>
+          <p class="room__meta">4 Zimmer · 4 Betten</p>
+          <h3>Einzelzimmer <span>privat</span></h3>
+          <p>Ganz für dich. Für Ruhesuchende und konzentrierte Workation-Wochen.</p>
+          <p class="room__price"><strong>85–110 €</strong> pro Zimmer / Nacht</p>
+        </article>
+      </div>
+
+      <p class="material-note reveal">
+        <svg class="ico" aria-hidden="true"><use href="#i-rings"/></svg>
+        Naturholz, Sichtbeton und alte Steinmauern. Viele Möbel stammen aus aufbereiteten Vintage-Stücken und recycelten Materialien – gefertigt von Handwerkern aus der Region.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ Räume ============ -->
+  <section class="section section--cream" id="raeume">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Gemeinschaftsflächen</p>
+        <h2 class="title">Unsere Räume</h2>
+        <div class="ornament" aria-hidden="true"><span></span><svg><use href="#i-quatrefoil"/></svg><span></span></div>
+        <p class="lead">Viel Platz zum Zusammensein – und genug Ecken für dich allein.</p>
+      </header>
+
+      <div class="spaces">
+        <article class="space reveal">
+          <figure class="photo photo--landscape">
+            <div class="photo__fallback photo__fallback--wood"><svg class="photo__ico" aria-hidden="true"><use href="#i-cup"/></svg></div>
+            <img class="photo__img" src="assets/img/cafe.jpg" alt="Plant-based Café mit Holztischen und Gewölbedecke" loading="lazy" onerror="window.klImgFallback&&klImgFallback(this)">
+          </figure>
+          <div class="space__body">
+            <p class="space__tag">täglich ca. 7:30–18:00</p>
+            <h3>Plant-based Café &amp; Community-Küche</h3>
+            <p>Rein pflanzlich, mit Obst, Gemüse und Kräutern aus dem eigenen Garten. Dazu regionaler Craft-Kombucha und Bio-Wein. In der Community-Küche kochst du selbst – am liebsten mit anderen.</p>
+          </div>
+        </article>
+
+        <article class="space reveal">
+          <figure class="photo photo--landscape">
+            <div class="photo__fallback photo__fallback--concrete"><svg class="photo__ico" aria-hidden="true"><use href="#i-laptop"/></svg></div>
+            <img class="photo__img" src="assets/img/coworking.jpg" alt="Coworking-Space mit Holzdesks vor Sichtbeton und historischem Gewölbe" loading="lazy" onerror="window.klImgFallback&&klImgFallback(this)">
+          </figure>
+          <div class="space__body">
+            <p class="space__tag">für Gäste 24/7</p>
+            <h3>Coworking-Space</h3>
+            <p>Desks, schnelles WLAN, Drucker und eine Meeting-Box für Calls. Mit dem Workation-Pass rund um die Uhr für dich da.</p>
+          </div>
+        </article>
+
+        <article class="space reveal">
+          <figure class="photo photo--landscape">
+            <div class="photo__fallback photo__fallback--mist"><svg class="photo__ico" aria-hidden="true"><use href="#i-pavilion"/></svg></div>
+            <img class="photo__img" src="assets/img/pavillon.jpg" alt="Yoga-Kurs im lichtdurchfluteten Christus-Pavillon" loading="lazy" onerror="window.klImgFallback&&klImgFallback(this)">
+          </figure>
+          <div class="space__body">
+            <p class="space__tag">Yoga- &amp; Retreat-Space · Offline-Zone</p>
+            <h3>Christus-Pavillon</h3>
+            <p>Licht, Stille, Weite. Hier finden Yoga, Meditation und Retreats statt, geleitet von externen Trainerinnen und Trainern.</p>
+          </div>
+        </article>
+
+        <article class="space reveal">
+          <figure class="photo photo--landscape">
+            <div class="photo__fallback photo__fallback--sage"><svg class="photo__ico" aria-hidden="true"><use href="#i-sprout"/></svg></div>
+            <img class="photo__img" src="assets/img/garten.jpg" alt="Klostergarten mit Gemüsebeeten, Liegestühlen und Lagerfeuerplatz" loading="lazy" onerror="window.klImgFallback&&klImgFallback(this)">
+          </figure>
+          <div class="space__body">
+            <p class="space__tag">Outdoor-Lounge · Offline-Zone</p>
+            <h3>Klostergarten</h3>
+            <p>Gemüse- und Kräuterbeete, Liegeplätze und abends das Lagerfeuer. Kein WLAN, nur draußen sein.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Ein Tag ============ -->
+  <section class="section section--paper day-section" id="tag">
+    <div class="sprig sprig--side" data-seed="41" aria-hidden="true"></div>
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Ein möglicher Tag</p>
+        <h2 class="title">Ein Tag im Loft</h2>
+        <div class="ornament" aria-hidden="true"><span></span><svg><use href="#i-quatrefoil"/></svg><span></span></div>
+        <p class="lead">Kein Pflichtprogramm, nur Möglichkeiten. So könnte dein Tag aussehen.</p>
+      </header>
+
+      <ol class="day">
+        <li class="reveal"><time>07:30</time><div><h3>Frühstück im Café</h3><p>Plant-based Breakfast-Bowl und Kaffee-Flat.</p></div></li>
+        <li class="reveal"><time>09:00</time><div><h3>Deep Work</h3><p>Ein Desk im Coworking-Space. Oder noch zehn Minuten hinter dem Vorhang.</p></div></li>
+        <li class="reveal"><time>12:30</time><div><h3>Mittag</h3><p>Bowls, Suppen oder das Tagesgericht im Café.</p></div></li>
+        <li class="reveal"><time>15:00</time><div><h3>Offline im Garten</h3><p>Handy ins Schließfach, Hände in die Beete.</p></div></li>
+        <li class="reveal"><time>18:00</time><div><h3>Yoga im Pavillon</h3><p>60 Minuten Drop-in-Kurs im Christus-Pavillon.</p></div></li>
+        <li class="reveal"><time>19:30</time><div><h3>Community-Kochen</h3><p>„Wer kocht heute Abend mit?“ – verabredet über die App, gekocht mit Zutaten aus dem Garten.</p></div></li>
+        <li class="reveal"><time>21:30</time><div><h3>Lagerfeuer oder Filmabend</h3><p>Und danach: Vorhang zu.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ Preise ============ -->
+  <section class="section section--cream" id="preise">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Preise</p>
+        <h2 class="title">Fair &amp; transparent</h2>
+        <div class="ornament" aria-hidden="true"><span></span><svg><use href="#i-quatrefoil"/></svg><span></span></div>
+        <p class="lead">Zwischen Hostel und Mittelklasse-Hotel: Design, Gemeinschaft und Nachhaltigkeit statt Luxus.</p>
+      </header>
+
+      <div class="pricing">
+        <div class="pricelist reveal">
+          <dl>
+            <div class="pricelist__row"><dt>Privacy-Pod<span>im 4er- oder 6er-Community-Room</span></dt><dd>35–45 €<small>/ Nacht</small></dd></div>
+            <div class="pricelist__row"><dt>Einzel- oder Doppelzimmer<span>minimalistisch &amp; privat</span></dt><dd>85–110 €<small>/ Nacht</small></dd></div>
+            <div class="pricelist__row"><dt>Frühstück<span>Plant-based Breakfast-Bowl &amp; Kaffee-Flat</span></dt><dd>14,50 €<small>/ Tag</small></dd></div>
+            <div class="pricelist__row"><dt>Mittag- &amp; Abendessen<span>Bowls, Suppen, Tagesgericht</span></dt><dd>9–14 €<small>/ Gericht</small></dd></div>
+            <div class="pricelist__row"><dt>Workation-Pass<span>WLAN, Coworking-Desk, Drucken, Meeting-Box</span></dt><dd>12 €<small>/ Tag · 50 € / Woche</small></dd></div>
+            <div class="pricelist__row"><dt>Yoga &amp; Meditation<span>Drop-in-Kurs, 60 Minuten</span></dt><dd>15 €<small>/ Kurs</small></dd></div>
+          </dl>
+          <p class="fineprint">Alle Preise brutto, Konzeptstand November 2026. Die endgültigen Preise gelten ab Buchungsstart am 04.05.2027.</p>
+        </div>
+
+        <form class="calc frame reveal" id="calc" aria-labelledby="calcTitle" novalidate>
+          <h3 class="calc__title" id="calcTitle">Dein Aufenthalt</h3>
+          <p class="calc__intro">Rechne kurz durch, was dich ein paar Tage im Kloster kosten.</p>
+
+          <fieldset class="calc__group">
+            <legend>Unterkunft</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="room" value="pod" checked><span>Privacy-Pod</span></label>
+              <label class="chip"><input type="radio" name="room" value="ez"><span>Einzelzimmer</span></label>
+              <label class="chip"><input type="radio" name="room" value="dz"><span>Doppelzimmer (2 P.)</span></label>
+            </div>
+          </fieldset>
+
+          <div class="calc__group">
+            <label class="calc__label" for="nights">Nächte <output id="nightsOut" for="nights">3</output></label>
+            <input class="range" type="range" id="nights" name="nights" min="1" max="21" value="3">
+          </div>
+
+          <fieldset class="calc__group">
+            <legend>Extras <span class="calc__hint">pro Person</span></legend>
+            <label class="check"><input type="checkbox" name="breakfast" checked><span>Frühstück <em>14,50 € / Tag</em></span></label>
+            <label class="check"><input type="checkbox" name="work"><span>Workation-Pass <em>12 € / Tag · 50 € / Woche</em></span></label>
+          </fieldset>
+
+          <div class="calc__group">
+            <label class="calc__label" for="yoga">Yoga- &amp; Meditationskurse <output id="yogaOut" for="yoga">1</output></label>
+            <input class="range" type="range" id="yoga" name="yoga" min="0" max="10" value="1">
+          </div>
+
+          <div class="calc__result">
+            <span class="calc__result-label">Geschätzt</span>
+            <strong class="calc__total" id="calcTotal" aria-live="polite" aria-atomic="true">–</strong>
+            <span class="calc__per" id="calcPer"></span>
+            <ul class="calc__lines" id="calcLines"></ul>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ App ============ -->
+  <section class="section section--paper" id="app">
+    <div class="container app">
+      <div class="app__text">
+        <header class="reveal">
+          <p class="eyebrow">Digitale Services</p>
+          <h2 class="title">Dein Concierge</h2>
+          <div class="ornament ornament--left" aria-hidden="true"><span></span><svg><use href="#i-quatrefoil"/></svg><span></span></div>
+          <p class="lead">Keine Rezeption, keine Warteschlange. Alles läuft über unsere Web-App: einfach, schnell, unauffällig.</p>
+        </header>
+
+        <div class="features reveal" role="tablist" aria-label="Funktionen der App">
+          <button class="feature is-active" type="button" role="tab" aria-selected="true" aria-controls="phoneScreens" data-screen="0">
+            <svg class="ico" aria-hidden="true"><use href="#i-key"/></svg>
+            <span><strong>Check-in &amp; Schlüssel</strong>Rund um die Uhr ein- und auschecken. Dein Smartphone öffnet per NFC dein Zimmer.</span>
+          </button>
+          <button class="feature" type="button" role="tab" aria-selected="false" aria-controls="phoneScreens" data-screen="1" tabindex="-1">
+            <svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg>
+            <span><strong>Buchen</strong>Yoga-Kurse, Workation-Pass und Shuttle mit zwei Taps.</span>
+          </button>
+          <button class="feature" type="button" role="tab" aria-selected="false" aria-controls="phoneScreens" data-screen="2" tabindex="-1">
+            <svg class="ico" aria-hidden="true"><use href="#i-users"/></svg>
+            <span><strong>Community</strong>„Wer kocht heute Abend mit?“ – finde andere Gäste für Kochen, Lagerfeuer oder Filmabend.</span>
+          </button>
+        </div>
+        <p class="fineprint reveal">Progressive Web-App: läuft direkt im Browser, ohne Download aus dem App Store. In den Offline-Zonen darf sie gerne Pause machen.</p>
+      </div>
+
+      <div class="app__phone reveal">
+        <div class="phone" id="phoneScreens" role="tabpanel" aria-label="Vorschau der App">
+          <div class="phone__notch" aria-hidden="true"></div>
+          <div class="phone__screen" aria-hidden="true">
+            <div class="phone__status"><span>18:24</span><span class="phone__status-icons"><i></i><i></i><i></i></span></div>
+            <div class="phone__head">
+              <svg><use href="#i-quatrefoil"/></svg>
+              <span>Kloster Loft</span>
+            </div>
+
+            <div class="screen is-active" data-screen="0">
+              <p class="screen__hello">Guten Abend, Lea</p>
+              <p class="screen__h">Du bist eingecheckt</p>
+              <div class="pcard">
+                <span class="pcard__k">Dein Pod</span>
+                <span class="pcard__v">Community-Room 3 · Pod C</span>
+                <span class="pcard__s">Mi 08.09. – So 12.09.</span>
+              </div>
+              <div class="nfc">
+                <div class="nfc__waves"><span></span><span></span><span></span></div>
+                <svg class="nfc__ico"><use href="#i-key"/></svg>
+              </div>
+              <p class="nfc__txt">Zum Öffnen ans Türschloss halten</p>
+              <div class="pcard pcard--row">
+                <svg><use href="#i-shuttle"/></svg>
+                <span><b>Shuttle gebucht</b> So 11:20 · Mühlhausen Bhf</span>
+              </div>
+            </div>
+
+            <div class="screen" data-screen="1">
+              <p class="screen__hello">Heute, Mittwoch</p>
+              <p class="screen__h">Buchen</p>
+              <div class="pcard pcard--book">
+                <span><b>Yoga im Christus-Pavillon</b>18:00 · 60 Min · 15 €</span>
+                <span class="pbtn">Buchen</span>
+              </div>
+              <div class="pcard pcard--book">
+                <span><b>Meditation im Garten</b>Do 07:00 · 60 Min · 15 €</span>
+                <span class="pbtn">Buchen</span>
+              </div>
+              <div class="pcard pcard--book is-done">
+                <span><b>Workation-Pass</b>Woche · 50 €</span>
+                <span class="pbtn">Aktiv</span>
+              </div>
+              <div class="pcard pcard--book">
+                <span><b>Shuttle zum Bahnhof</b>So 11:20 · Mühlhausen</span>
+                <span class="pbtn">Buchen</span>
+              </div>
+            </div>
+
+            <div class="screen" data-screen="2">
+              <p class="screen__hello">Community</p>
+              <p class="screen__h">Wer kocht heute Abend mit?</p>
+              <div class="pcard pcard--event">
+                <span class="pcard__k">19:30 · Community-Küche</span>
+                <span class="pcard__v">Kürbis-Curry mit Kräutern aus dem Garten</span>
+                <span class="avatars"><i>J</i><i>M</i><i>S</i><i>+2</i></span>
+                <span class="pbtn pbtn--wide">Ich bin dabei</span>
+              </div>
+              <div class="pcard pcard--row">
+                <svg><use href="#i-sun"/></svg>
+                <span><b>Lagerfeuer im Klostergarten</b> 21:30 · 8 dabei</span>
+              </div>
+              <div class="pcard pcard--row">
+                <svg><use href="#i-wifi-off"/></svg>
+                <span><b>Offline-Zone</b> Garten &amp; Retreat-Space</span>
+              </div>
+            </div>
+
+            <div class="phone__tabbar"><i class="is-on"></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Nachhaltigkeit (Slide-Stil) ============ -->
+  <section class="section section--sage eco" id="nachhaltigkeit" aria-labelledby="ecoTitle">
+    <div class="container eco__wrap">
+      <div class="sprig sprig--eco-tr" data-seed="12" aria-hidden="true"></div>
+      <div class="sprig sprig--eco-bl" data-seed="31" aria-hidden="true"></div>
+      <div class="eco__card frame reveal">
+        <h2 class="title title--slide" id="ecoTitle">Nachhaltig ab Bau</h2>
+        <p class="lead">Der grünste Neubau ist der, den man nicht bauen muss.</p>
+        <ul class="eco__list">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-arch"/></svg><strong>Umnutzung statt Neubau</strong><span>Wir bauen im Bestand um und sparen so graue Energie.</span></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-rings"/></svg><strong>Heimisches Naturholz</strong><span>Wächst nach und speichert langfristig CO₂.</span></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-sun"/></svg><strong>Wärmepumpe &amp; Photovoltaik</strong><span>Senken den Energieverbrauch im laufenden Betrieb.</span></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-leaf"/></svg><strong>100 % pflanzlich</strong><span>Weniger Wasserverbrauch und Treibhausgase als in klassischen Hotels.</span></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-cycle"/></svg><strong>Upcycling &amp; Handwerk</strong><span>Vintage-Möbel und recycelte Materialien, gefertigt in der Region.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Anreise & Zeiten ============ -->
+  <section class="section section--cream" id="anreise">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Anreise &amp; Öffnungszeiten</p>
+        <h2 class="title">So kommst du zu uns</h2>
+        <div class="ornament" aria-hidden="true"><span></span><svg><use href="#i-quatrefoil"/></svg><span></span></div>
+        <p class="lead">Ohne eigenes Auto? Perfekt. Genau dafür gibt es unser Shuttle.</p>
+      </header>
+
+      <div class="travel">
+        <div class="travel__route reveal">
+          <ol class="route" aria-label="Anreise ohne Auto">
+            <li><span class="route__ico"><svg class="ico" aria-hidden="true"><use href="#i-train"/></svg></span><span class="route__txt"><strong>Mit der Bahn</strong><span>bis Mühlhausen (Thüringen)</span></span></li>
+            <li><span class="route__ico"><svg class="ico" aria-hidden="true"><use href="#i-shuttle"/></svg></span><span class="route__txt"><strong>Shuttle</strong><span>vom Bahnhof ins Kloster, gebucht über die App</span></span></li>
+            <li><span class="route__ico route__ico--dest"><svg class="ico" aria-hidden="true"><use href="#i-quatrefoil"/></svg></span><span class="route__txt"><strong>Ankommen</strong><span>Check-in per App, rund um die Uhr</span></span></li>
+          </ol>
+          <p class="travel__car"><svg class="ico" aria-hidden="true"><use href="#i-car"/></svg> Natürlich kannst du auch mit dem Auto anreisen.</p>
+          <p class="travel__addr"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg> Kloster Volkenroda · Gemeinde Körner · Unstrut-Hainich-Kreis · Thüringen</p>
+        </div>
+
+        <div class="hours frame reveal">
+          <h3 class="hours__title">Öffnungszeiten</h3>
+          <dl class="hours__list">
+            <div><dt>Geöffnet</dt><dd>ganzjährig, an rund 339 Tagen</dd></div>
+            <div><dt>Betriebspause</dt><dd>ca. 06.–31. Januar</dd></div>
+            <div><dt>Weihnachten &amp; Silvester</dt><dd>geöffnet – Digital Detox über die Feiertage</dd></div>
+            <div><dt>Check-in &amp; Check-out</dt><dd>24/7 per App</dd></div>
+            <div><dt>Café</dt><dd>täglich ca. 7:30–18:00 Uhr</dd></div>
+            <div><dt>Coworking-Space</dt><dd>24/7 für Gäste</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <aside class="groups reveal" aria-label="Gruppen">
+        <svg class="groups__ico" aria-hidden="true"><use href="#i-users"/></svg>
+        <div>
+          <h3>Mit der ganzen Gruppe?</h3>
+          <p>Yoga-Retreat oder Team-Workation: Wir nehmen Gruppen von 20–30 Personen auf, und es bleibt trotzdem Platz für Einzelreisende.</p>
+        </div>
+        <a class="btn btn--ghost" href="#vormerken" data-group-link>Gruppe vormerken</a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ Vormerken / Countdown ============ -->
+  <section class="section signup" id="vormerken" aria-labelledby="signupTitle">
+    <div class="sprig sprig--signup" data-seed="55" aria-hidden="true"></div>
+    <div class="container signup__inner">
+      <div class="signup__count reveal">
+        <p class="eyebrow eyebrow--light">Eröffnung am 08.09.2027</p>
+        <h2 class="title title--light" id="signupTitle">Bald geht’s los</h2>
+        <p class="countdown" id="countdown"><strong id="cdDays">–</strong><span id="cdLabel">Tage bis zur Eröffnung</span></p>
+        <p class="countdown__sub" id="cdBooking">Buchungsstart am 04.05.2027</p>
+      </div>
+
+      <div class="signup__form frame reveal">
+        <form id="signupForm" class="sform">
+          <h3 class="sform__title">Sag mir Bescheid, wenn’s losgeht</h3>
+          <p>Wir schicken dir eine kurze Nachricht zum Buchungsstart. Kein Spam, versprochen.</p>
+          <label class="sform__label" for="email">E-Mail-Adresse</label>
+          <div class="sform__row">
+            <input class="sform__input" type="email" id="email" name="email" required autocomplete="email" placeholder="du@beispiel.de">
+            <button class="btn btn--primary" type="submit">Vormerken</button>
+          </div>
+          <label class="check check--small"><input type="checkbox" name="group" id="groupCheck"><span>Ich plane eine Gruppenreise (20–30 Personen)</span></label>
+        </form>
+        <div class="sform__done" id="signupDone" hidden tabindex="-1">
+          <svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>
+          <h3 class="sform__title">Danke, du bist vorgemerkt!</h3>
+          <p>Wir melden uns zum Buchungsstart am 04.05.2027.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="milestones-wrap reveal" id="milestones">
+        <ol class="milestones" aria-label="Zeitplan bis zur Eröffnung">
+          <li style="--pos:0%"><span class="ms__date">23.10.2026</span><span class="ms__name">Projektstart</span></li>
+          <li style="--pos:21.9%"><span class="ms__date">01.01.2027</span><span class="ms__name">Projektfreigabe</span></li>
+          <li style="--pos:60.3%"><span class="ms__date">04.05.2027</span><span class="ms__name">Buchungsstart</span></li>
+          <li style="--pos:100%" class="is-goal"><span class="ms__date">08.09.2027</span><span class="ms__name">Eröffnung</span></li>
+        </ol>
+        <span class="ms-today" aria-hidden="true"><span>Heute</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section section--cream" id="faq">
+    <div class="container container--narrow">
+      <header class="section-head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2 class="title">Gut zu wissen</h2>
+        <div class="ornament" aria-hidden="true"><span></span><svg><use href="#i-quatrefoil"/></svg><span></span></div>
+      </header>
+
+      <div class="faq reveal">
+        <details>
+          <summary>Muss ich religiös sein, um hier zu übernachten?</summary>
+          <p>Nein. Das Kloster-Loft ist zu 100&nbsp;% weltlich und offen für alle, unabhängig von Herkunft, Glaube oder Identität. Come as you are.</p>
+        </details>
+        <details>
+          <summary>Gibt es WLAN, oder ist hier alles Detox?</summary>
+          <p>Beides. Im Coworking-Space gibt es schnelles WLAN. Im Klostergarten und im Retreat-Space ist bewusst keins verfügbar. Das sind unsere Offline-Zonen.</p>
+        </details>
+        <details>
+          <summary>Wie funktioniert der Check-in ohne Rezeption?</summary>
+          <p>Über unsere Web-App: Check-in und Check-out gehen rund um die Uhr, und dein Smartphone öffnet per NFC dein Zimmer.</p>
+        </details>
+        <details>
+          <summary>Was genau ist ein Privacy-Pod?</summary>
+          <p>Eine Schlafkabine in einem 4er- oder 6er-Community-Room, mit Vorhang, eigenem Licht, Steckdose und Schließfach. Gemeinschaft, aber mit eigener Rückzugsecke.</p>
+        </details>
+        <details>
+          <summary>Gibt es im Café auch Fleisch?</summary>
+          <p>Nein, unser Café ist rein pflanzlich. Wir kochen mit Zutaten aus dem eigenen Garten und mit regionalen Produkten wie Craft-Kombucha und Bio-Wein.</p>
+        </details>
+        <details>
+          <summary>Können wir als Gruppe kommen?</summary>
+          <p>Ja. Für Yoga-Retreats oder Team-Workations nehmen wir Gruppen von 20–30 Personen auf.</p>
+        </details>
+        <details>
+          <summary>Wann habt ihr geschlossen?</summary>
+          <p>Von ca. 06. bis 31. Januar machen wir Pause für Wartung, Reparaturen und Teamurlaub. Weihnachten und Silvester haben wir geöffnet.</p>
+        </details>
+        <details>
+          <summary>Ab wann kann ich buchen?</summary>
+          <p>Der Buchungsstart ist für den 04.05.2027 geplant, die Eröffnung für den 08.09.2027.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ Footer ============ -->
+<footer class="site-footer">
+  <div class="container footer">
+    <div class="footer__brand">
+      <img class="footer__emblem" src="assets/logo-emblem.png" width="1060" height="366" alt="" loading="lazy">
+      <p class="footer__name">Kloster Loft</p>
+      <p class="footer__sub">&amp; Vacation Retreat</p>
+    </div>
+    <div class="footer__col">
+      <h2 class="footer__h">Adresse</h2>
+      <p>Kloster Volkenroda<br>Gemeinde Körner<br>Unstrut-Hainich-Kreis, Thüringen</p>
+    </div>
+    <div class="footer__col">
+      <h2 class="footer__h">Entdecken</h2>
+      <ul>
+        <li><a href="#idee">Idee</a></li>
+        <li><a href="#schlafen">Zimmer &amp; Pods</a></li>
+        <li><a href="#preise">Preise</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h2 class="footer__h">Rechtliches</h2>
+      <ul>
+        <li><a href="#">Impressum</a></li>
+        <li><a href="#">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <p>Ein Pilotprojekt von B&amp;S Legendary Hotels</p>
+    <p>© <span id="year">2026</span> Kloster Loft &amp; Vacation Retreat</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
