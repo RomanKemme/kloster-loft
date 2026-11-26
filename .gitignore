@@ -6,3 +6,6 @@ WhatsApp Image*.jpeg
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Original-Bilder in voller Auflösung (lokal behalten)
+bilder-original/
